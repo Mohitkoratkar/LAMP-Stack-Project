@@ -4,7 +4,7 @@ A proof-of-concept (POC) web application demonstrating a multi-tier, highly avai
 
 ## 🏗️ Architecture Overview
 
-![Architecture Diagram](docs/architecture.png)
+![Architecture Diagram]
 
 ### Request Flow
 1. **DNS Resolution:** User accesses the custom domain (`https://poc.example.com`), which **Amazon Route 53** resolves via an Alias `A` record to the Classic Load Balancer.
